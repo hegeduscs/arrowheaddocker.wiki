@@ -80,14 +80,14 @@ $ rm -rf go
 
 ## 3. Clone and Build
 
-Clone the smart parking repository:
+Clone the arrowhead docker repository:
 ```bash
-$ git clone --recurse-submodules https://github.com/tuw-cpsg/arrowhead-iot.git
+$ git clone --recurse-submodules https://github.com/hegeduscs/arrowheaddocker.git
 ```
 
 Build the arrowhead core systems:
 ```bash
-$ cd smart-parking/submodules/arrowhead
+$ cd arrowheaddocker/submodules/arrowhead
 $ mvn install
 ```
 
