@@ -93,8 +93,8 @@ $ mvn install
 
 ## 4. Start Docker Environment
 
-Finally switch into the directory containing the desired environment and execute:
+Finally switch into the directory containing the desired environment (docker-compose.yml) and execute:
 ```bash
-$ ./docker-compose.sh up -d database # This step gives the database a head start (optional)
-$ ./docker-compose.sh up
+$ docker-compose up -d database # This step gives the database a head start (optional)
+$ docker-compose up
 ```
